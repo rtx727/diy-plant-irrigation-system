@@ -1,5 +1,9 @@
 # DIY Plant Irrigation System
 
+![Stage: Concept design](https://img.shields.io/badge/Stage-Concept_design-E07800)
+![Control: Microcontroller](https://img.shields.io/badge/Control-Microcontroller-00979D)
+![Application: Plant irrigation](https://img.shields.io/badge/Application-Plant_irrigation-348447)
+
 **Concept design · 28 December 2026**
 
 The goal is to water potted plants automatically while the owner is away. The first engineering question is how reliably the system can deliver a chosen volume as the reservoir empties. The second is whether water stops flowing when commanded, including after a power interruption.
