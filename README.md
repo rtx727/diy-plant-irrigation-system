@@ -2,6 +2,7 @@
 
 ![Stage: Concept design](https://img.shields.io/badge/Stage-Concept_design-E07800)
 ![Control: Microcontroller](https://img.shields.io/badge/Control-Microcontroller-00979D)
+![CAD: SOLIDWORKS](https://img.shields.io/badge/CAD-SOLIDWORKS-DA291C)
 ![Application: Plant irrigation](https://img.shields.io/badge/Application-Plant_irrigation-348447)
 
 **Concept design · 28 December 2026**
